@@ -1399,6 +1399,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://keploy.io/blog/community/fault-injection-testing</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://wp.keploy.io/wp-content/uploads/2026/12/fault-injection-testing-cover.webp</image:loc>
+      <image:title>Fault Injection Testing: How to Test API Failures</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://keploy.io/blog/community/feature-flags</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.70</priority>
